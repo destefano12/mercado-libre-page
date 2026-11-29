@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 500" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Ofertas Altamira: hasta 30% off y hasta 18 cuotas sin interés">
+  <defs>
+    <linearGradient id="fondo" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#8fd0f5"/>
+      <stop offset="1" stop-color="#5bb4ea"/>
+    </linearGradient>
+  </defs>
+  <rect width="1920" height="500" fill="url(#fondo)"/>
+  <!-- Cordillera de fondo, guiño al nombre -->
+  <path d="M0 500 L260 300 L420 410 L640 230 L860 420 L1080 260 L1300 430 L1520 280 L1720 400 L1920 300 V500 Z" fill="#ffffff" opacity=".18"/>
+  <circle cx="1560" cy="120" r="70" fill="#ffffff" opacity=".35"/>
+
+  <!-- Texto -->
+  <g font-family="'Trebuchet MS','Segoe UI',Arial,sans-serif" fill="#123a6b">
+    <rect x="300" y="92" width="290" height="44" rx="22" fill="#123a6b"/>
+    <text x="445" y="123" font-size="22" font-weight="700" letter-spacing="3" fill="#ffffff" text-anchor="middle">SEMANA ALTAMIRA</text>
+    <text x="300" y="215" font-size="54" font-weight="400">Electro y hogar con</text>
+    <text x="300" y="318" font-size="118" font-weight="700">hasta 30% off</text>
+    <rect x="300" y="352" width="420" height="58" rx="29" fill="#ffffff"/>
+    <text x="510" y="390" font-size="26" font-weight="700" text-anchor="middle">y hasta 18 cuotas sin interés</text>
+  </g>
+
+  <!-- Heladera ilustrada -->
+  <g transform="translate(1250 90)">
+    <ellipse cx="120" cy="372" rx="130" ry="14" fill="#123a6b" opacity=".18"/>
+    <rect x="20" y="0" width="200" height="360" rx="18" fill="#ffffff"/>
+    <rect x="20" y="0" width="200" height="130" rx="18" fill="#f1f7fc"/>
+    <path d="M20 130 H220" stroke="#c9dcec" stroke-width="4"/>
+    <rect x="188" y="40" width="10" height="60" rx="5" fill="#9fb8cf"/>
+    <rect x="188" y="160" width="10" height="90" rx="5" fill="#9fb8cf"/>
+    <rect x="46" y="160" width="60" height="24" rx="6" fill="#d9ecf8"/>
+  </g>
+  <!-- Lavarropas ilustrado -->
+  <g transform="translate(1500 210)">
+    <rect x="0" y="0" width="200" height="240" rx="16" fill="#ffffff"/>
+    <rect x="0" y="0" width="200" height="48" rx="16" fill="#e6f1fa"/>
+    <circle cx="40" cy="24" r="9" fill="#5bb4ea"/>
+    <rect x="120" y="16" width="60" height="16" rx="8" fill="#c9dcec"/>
+    <circle cx="100" cy="146" r="68" fill="#d9ecf8" stroke="#9fb8cf" stroke-width="10"/>
+    <path d="M52 160 Q100 130 148 160 Q120 196 100 196 Q74 196 52 160 Z" fill="#8fd0f5" opacity=".8"/>
+  </g>
+</svg>

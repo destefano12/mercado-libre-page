@@ -23,13 +23,13 @@ async function render(ruta = "/mercado-live") {
   );
 }
 
-test("server-renders the Mercado Live marketplace shell", async () => {
+test("server-renders the Altamira Mercado marketplace shell", async () => {
   const response = await render();
   assert.equal(response.status, 200);
   assert.match(response.headers.get("content-type") ?? "", /^text\/html\b/i);
 
   const html = await response.text();
-  assert.match(html, /<title>Mercado Live \| Home<\/title>/i);
+  assert.match(html, /<title>Altamira Mercado \| Inicio<\/title>/i);
   assert.match(html, /mercado/i);
   assert.match(html, /Ingresá/i);
   assert.match(html, /Crear cuenta/i);
@@ -38,7 +38,7 @@ test("server-renders the Mercado Live marketplace shell", async () => {
   assert.doesNotMatch(html, /codex-preview|react-loading-skeleton|Your site is taking shape/i);
 });
 
-test("adds the Mercado Libre RP work application and worker flow", async () => {
+test("adds the Altamira Mercado RP work application and worker flow", async () => {
   const page = await readFile(
     new URL("../app/components/MarketplaceApp.tsx", import.meta.url),
     "utf8",
@@ -297,7 +297,7 @@ test("matches the official-style account profile menu", async () => {
 
   assert.match(page, /account-menu__profile/);
   assert.match(page, /Agregar cuenta/);
-  assert.match(page, /meli\+ Viví Mercado Libre como un experto/);
+  assert.match(page, /altamira\+ Viví Altamira Mercado como un experto/);
   assert.match(page, /Créditos/);
   assert.match(page, /Suscripciones/);
   assert.match(page, /Mercado Play/);
@@ -335,8 +335,8 @@ test("keeps the product implementation wired to local IMG assets", async () => {
   const marketplace = await readFile(new URL("../app/data/marketplace.ts", import.meta.url), "utf8");
   const packageJson = await readFile(new URL("../package.json", import.meta.url), "utf8");
 
-  assert.match(page, /@\/IMG\/official\/mercado-libre-logo\.webp/);
-  assert.match(page, /@\/IMG\/official\/home-hero\.webp/);
+  assert.match(page, /@\/IMG\/marca\/altamira-mercado-logo\.svg/);
+  assert.match(page, /@\/IMG\/marca\/home-hero-altamira\.svg/);
   assert.match(marketplace, /@\/IMG\/official\/hbo-widget\.jpg/);
   assert.match(marketplace, /@\/IMG\/official\/disney-widget\.jpg/);
   assert.doesNotMatch(page, /Captura de pantalla/);
@@ -935,7 +935,7 @@ test("invites classmates from the owner's own mailbox", async () => {
   assert.match(modulo, /Copiar el enlace/);
 });
 
-test("opens on Mercado Live, with Estudiar Mejor on its own path", async () => {
+test("opens on Altamira Mercado, with Estudiar Mejor on its own path", async () => {
   // La raiz es el marketplace; Estudiar Mejor sigue entero en su propia
   // direccion.
   const raiz = await render("/");

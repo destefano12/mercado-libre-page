@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 268 88" role="img" aria-label="Altamira Mercado">
+  <!-- Emblema: montañas al amanecer dentro de un círculo azul. -->
+  <circle cx="44" cy="44" r="40" fill="#123a6b"/>
+  <circle cx="58" cy="30" r="8" fill="#ffffff" opacity=".9"/>
+  <path d="M10 64 L34 30 L46 46 L56 34 L78 64 Z" fill="#ffffff"/>
+  <path d="M34 30 L40 39 L34 36 L28 39 Z" fill="#9fd6f7"/>
+  <path d="M56 34 L61 41 L56 39 L51 41 Z" fill="#9fd6f7"/>
+  <path d="M10 64 H78" stroke="#123a6b" stroke-width="2"/>
+  <!-- Nombre -->
+  <text x="96" y="44" font-family="'Trebuchet MS', 'Segoe UI', Arial, sans-serif" font-size="31" font-weight="700" letter-spacing="1.5" fill="#123a6b">ALTAMIRA</text>
+  <text x="97" y="72" font-family="'Trebuchet MS', 'Segoe UI', Arial, sans-serif" font-size="22" font-weight="400" letter-spacing="5" fill="#123a6b">mercado</text>
+</svg>

@@ -2,9 +2,9 @@
 
 import { useCallback, useEffect, useMemo, useState } from "react";
 import type { FormEvent } from "react";
-import mercadoLibreLogo from "@/IMG/official/mercado-libre-logo.webp";
-import homeHero from "@/IMG/official/home-hero.webp";
-import headerOffer from "@/IMG/official/header-offer.webp";
+import altamiraLogo from "@/IMG/marca/altamira-mercado-logo.svg";
+import homeHero from "@/IMG/marca/home-hero-altamira.svg";
+import headerOffer from "@/IMG/marca/header-offer-altamira.svg";
 import newBuyerIcon from "@/IMG/official/new-buyer.svg";
 import registrationIcon from "@/IMG/official/registration.svg";
 import paymentMethodsIcon from "@/IMG/official/payment-methods.svg";
@@ -218,7 +218,7 @@ function assetSource(asset: string | { src: string }) {
 }
 
 const officialAssets = {
-  logo: assetSource(mercadoLibreLogo),
+  logo: assetSource(altamiraLogo),
   hero: assetSource(homeHero),
   headerOffer: assetSource(headerOffer),
   newBuyer: assetSource(newBuyerIcon),
@@ -2113,7 +2113,7 @@ export function MarketplaceApp() {
     return (
       <main className="marketplace-shell marketplace-shell--auth">
         <header className="auth-header">
-          <img className="ml-logo" src={officialAssets.logo} alt="Mercado Libre" />
+          <img className="ml-logo" src={officialAssets.logo} alt="Altamira Mercado" />
         </header>
         <section className="auth-stage">
           <AuthModal
@@ -2419,7 +2419,7 @@ export function MarketplaceApp() {
               Agregar cuenta
             </button>
             <button className="account-menu__meli" type="button" onClick={() => openPage("help")}>
-              meli+ Viví Mercado Libre como un experto <span>›</span>
+              altamira+ Viví Altamira Mercado como un experto <span>›</span>
             </button>
             <div className="account-menu__section">
               <button type="button" onClick={() => openPage("purchases")}>Compras</button>
@@ -2493,7 +2493,7 @@ export function MarketplaceApp() {
       {view === "home" ? (
         <>
           <section className="home-hero" aria-label="Promociones destacadas">
-            <img src={officialAssets.hero} alt="Ofertazos: hasta 30% off y hasta 18 cuotas sin interés" />
+            <img src={officialAssets.hero} alt="Semana Altamira: electro y hogar con hasta 30% off y hasta 18 cuotas sin interés" />
           </section>
 
           <div className="home-content">
@@ -2543,7 +2543,7 @@ export function MarketplaceApp() {
               </button>
             </section>
 
-            <section className="service-strip" aria-label="Servicios de Mercado Live">
+            <section className="service-strip" aria-label="Servicios de Altamira Mercado">
               <button type="button" onClick={() => openPage("help")}>
                 <WalletIcon />
                 <span><strong>Mercado Pago</strong><small>Pagá rápido y seguro</small></span>
@@ -3872,7 +3872,7 @@ export function MarketplaceApp() {
           </div>
           <div className="work-hero">
             <div>
-              <span>Mercado Libre RP</span>
+              <span>Altamira Mercado RP</span>
               <h1>Trabaja con nosotros</h1>
               <p>Postulate para formar parte del equipo de entregas, asistencia y servicios dentro del roleplay.</p>
             </div>
@@ -3895,7 +3895,7 @@ export function MarketplaceApp() {
           {workState?.application?.status === "accepted" ? (
             <div className="work-status-card work-status-card--accepted">
               <span>Aceptada</span>
-              <h2>Ya sos trabajador de Mercado Libre RP</h2>
+              <h2>Ya sos trabajador de Altamira Mercado RP</h2>
               <p>Desde tu panel podes activar disponibilidad, recibir pedidos, completar entregas y ver recompensas.</p>
               <button type="button" onClick={() => openPage("work")}>Ir al panel de trabajador</button>
             </div>
@@ -3938,7 +3938,7 @@ export function MarketplaceApp() {
               <label>Informacion adicional<textarea value={workForm.additionalInfo} onChange={(event) => updateWorkForm("additionalInfo", event.target.value)} /></label>
               <label className="work-terms">
                 <input required type="checkbox" checked={workForm.termsAccepted} onChange={(event) => updateWorkForm("termsAccepted", event.target.checked)} />
-                Acepto los terminos y condiciones de Mercado Libre RP.
+                Acepto los terminos y condiciones de Altamira Mercado RP.
               </label>
               <button className="work-primary" type="submit" disabled={workSubmitting}>
                 {workSubmitting ? "Enviando..." : "Enviar solicitud"}
@@ -3956,7 +3956,7 @@ export function MarketplaceApp() {
           <div className="special-heading">
             <div>
               <h1>Solicitudes laborales</h1>
-              <p>Revision de postulantes para Mercado Libre RP.</p>
+              <p>Revision de postulantes para Altamira Mercado RP.</p>
             </div>
             <button type="button" onClick={() => void loadWorkSnapshot()}>Actualizar</button>
           </div>
@@ -4008,7 +4008,7 @@ export function MarketplaceApp() {
           <div className="work-dashboard-head">
             <div>
               <span>Panel del trabajador</span>
-              <h1>Mercado Libre RP Entregas</h1>
+              <h1>Altamira Mercado RP Entregas</h1>
               <p>{workState?.worker?.available ? "Estas disponible para recibir pedidos." : "Activa tu disponibilidad para comenzar."}</p>
             </div>
             <div className="work-dashboard-head__actions">

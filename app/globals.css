@@ -1,5 +1,6 @@
 :root {
-  --yellow: #ffe600;
+  /* Color de la marca Altamira Mercado. */
+  --celeste: #74c3f0;
   --blue: #3483fa;
   --blue-dark: #2968c8;
   --green: #00a650;
@@ -52,7 +53,7 @@ button {
   z-index: 40;
   height: 100px;
   color: #333;
-  background: var(--yellow);
+  background: var(--celeste);
   box-shadow: 0 1px 0 rgba(0, 0, 0, 0.12);
 }
 
@@ -364,7 +365,7 @@ button {
   padding: 0 4px;
   color: var(--blue);
   border: 1px solid var(--blue);
-  background: var(--yellow);
+  background: var(--celeste);
   border-radius: 7px;
   font-size: 7px;
   font-weight: 800;
@@ -986,7 +987,7 @@ button {
 .home-hero {
   height: 340px;
   overflow: hidden;
-  background: #f7c800;
+  background: var(--celeste);
 }
 
 .home-hero > img {
@@ -1790,7 +1791,7 @@ button {
   height: 23px;
   border: 2px solid currentColor;
   border-radius: 4px;
-  box-shadow: inset 0 7px #ffe600;
+  box-shadow: inset 0 7px var(--celeste);
 }
 
 .supermarket-aisle-icon--pantry::after {
@@ -2018,8 +2019,8 @@ button {
 }
 
 .play-nav button:first-of-type {
-  color: #ffe600;
-  border-bottom: 3px solid #ffe600;
+  color: var(--celeste);
+  border-bottom: 3px solid var(--celeste);
 }
 
 .play-nav label {
@@ -2068,7 +2069,7 @@ button {
   min-height: 48px;
   padding: 0 22px;
   border: 0;
-  background: #ffe600;
+  background: var(--celeste);
   border-radius: 6px;
   font-weight: 700;
 }
@@ -2104,7 +2105,7 @@ button {
   display: grid;
   overflow: hidden;
   place-items: center;
-  background: #ffe600;
+  background: var(--celeste);
   animation: play-splash-background 1450ms ease-in-out both;
   inset: 0;
 }
@@ -2145,7 +2146,7 @@ button {
 @keyframes play-splash-background {
   0%,
   46% {
-    background: #ffe600;
+    background: var(--celeste);
   }
   72%,
   100% {
@@ -2274,8 +2275,8 @@ button {
 }
 
 .play-tabs button.is-active {
-  color: #ffe600;
-  border-bottom-color: #ffe600;
+  color: var(--celeste);
+  border-bottom-color: var(--celeste);
 }
 
 .play-search {
@@ -2381,7 +2382,7 @@ button {
   min-height: 48px;
   padding: 0 22px;
   border: 0;
-  background: #ffe600;
+  background: var(--celeste);
   border-radius: 6px;
   font-weight: 700;
 }
@@ -2447,7 +2448,7 @@ button {
 
 .play-dots button.is-active {
   width: 20px;
-  background: #ffe600;
+  background: var(--celeste);
   border-radius: 999px;
 }
 
@@ -2513,7 +2514,7 @@ button {
   width: fit-content;
   padding: 3px 9px;
   color: #121212;
-  background: #ffe600;
+  background: var(--celeste);
   border-radius: 999px;
   font-size: 12px;
   font-weight: 700;
@@ -2578,7 +2579,7 @@ button {
   padding: 0 16px;
   color: #111;
   border: 0;
-  background: #ffe600;
+  background: var(--celeste);
   border-radius: 6px;
   font-weight: 600;
 }
@@ -3729,7 +3730,7 @@ button {
   position: absolute;
   inset: 0;
   background:
-    linear-gradient(90deg, rgba(255, 230, 0, 0.9), rgba(52, 131, 250, 0.9))
+    linear-gradient(90deg, rgba(116, 195, 240, 0.9), rgba(52, 131, 250, 0.9))
     var(--route-left, 0%) bottom / var(--route-width, 0%) 5px no-repeat;
   border-bottom: 5px solid rgba(255, 255, 255, 0.7);
   border-radius: 8px;
@@ -3966,7 +3967,7 @@ button {
   height: 64px;
   align-items: center;
   padding-left: max(24px, calc((100% - 1200px) / 2));
-  background: var(--yellow);
+  background: var(--celeste);
 }
 
 .auth-stage {
@@ -4558,7 +4559,7 @@ button {
   justify-content: space-between;
   gap: 24px;
   padding: 30px 34px;
-  border-top: 5px solid var(--yellow);
+  border-top: 5px solid var(--celeste);
 }
 
 .work-hero span,
@@ -4898,7 +4899,7 @@ button {
 }
 
 .coupons-hero > div > span {
-  color: #ffe600;
+  color: var(--celeste);
   font-size: 12px;
   font-weight: 700;
 }
@@ -5019,7 +5020,7 @@ button {
   min-height: 245px;
   padding: 24px;
   background: #fff;
-  border-left: 7px solid var(--yellow);
+  border-left: 7px solid var(--celeste);
   border-radius: 6px;
   box-shadow: 0 1px 2px rgba(0, 0, 0, 0.12);
 }
@@ -5208,7 +5209,7 @@ button {
   place-items: center;
   align-content: center;
   padding: 30px;
-  background: var(--yellow);
+  background: var(--celeste);
   border-radius: 6px;
 }
 
@@ -5557,7 +5558,7 @@ button {
   margin: -24px calc(50% - 50vw) 0;
   padding: 34px 16px 38px;
   color: #111;
-  background: linear-gradient(#ffe600 0 47px, #f5f5f5 47px);
+  background: linear-gradient(var(--celeste) 0 47px, #f5f5f5 47px);
   border-radius: 0;
   box-shadow: inset 0 -1px #e6e6e6;
 }
@@ -5717,7 +5718,7 @@ button {
   align-items: center;
   height: 64px;
   padding: 0 max(18px, calc((100% - 1200px) / 2));
-  background: var(--yellow);
+  background: var(--celeste);
   box-shadow: 0 1px 0 rgba(0, 0, 0, 0.14);
 }
 
@@ -6295,7 +6296,8 @@ button {
   }
 
   .home-hero > img {
-    object-position: center;
+    /* El texto del banner esta a la izquierda: se lo prioriza al recortar. */
+    object-position: 30% center;
   }
 
   .home-content {
@@ -6434,7 +6436,8 @@ button {
   }
 
   .home-hero > img {
-    object-position: center;
+    /* El texto del banner esta a la izquierda: se lo prioriza al recortar. */
+    object-position: 30% center;
   }
 
   .home-content {

@@ -1,7 +1,7 @@
 import type { CategoryId } from "../../data/marketplace";
 
 /**
- * Ilustraciones propias de Mercado Live, dibujadas en SVG. Sirven para los
+ * Ilustraciones propias de Altamira Mercado, dibujadas en SVG. Sirven para los
  * banners, las portadas de categoria y los anuncios: no dependen de fotos de
  * terceros y se ven nitidas en cualquier pantalla.
  */
